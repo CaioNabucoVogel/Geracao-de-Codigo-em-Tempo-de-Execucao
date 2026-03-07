@@ -39,7 +39,9 @@ Preparação dos parâmetros conforme especificação:
 
 
 FIX: Insere valores constantes nos registradores
+
 PARAM: Repassa parâmetros recebidos
+
 IND: Acessa valores através de ponteiros indiretos
 
 
