@@ -1,0 +1,74 @@
+Caio Nabuco Vogel - Matrícula: 2310878
+Vinícius Nahuel Naveiras Coutinho - Matrícula: 2311693
+
+Foram realizados testes com funções que multiplicam valores,
+verificam prefixos de strings, comparam strings e executam operações
+com valores indiretos. Esses testes abrangeram diferentes combinações
+de tipo e origens dos parâmetros pedidos.
+
+Descrição dos Testes.
+
+Teste 1 (Adição de Constante):
+
+Função original: int add_constant(int x)
+Parâmetros:
+x: FIX, valor fixo (10).
+Descrição: Gera uma nova função que soma 5 ao valor fixo 10.
+Resultado esperado: 15.
+
+Teste 2 (Concatenação de Strings)
+
+Função original: strcat(char* s1, char* s2)
+
+Parâmetros:
+s1: FIX, string fixa usada como base.
+s2: PARAM, string fornecida como argumento para concatenação.
+Descrição: Testa a concatenação de uma string fixa com outra string fornecida como argumento.
+Resultado esperado: 
+A string fixa_string_input_string será exibida como resultado.
+
+Teste 3 (Multiplicação Escalar de Vetor)
+
+Função original: void multiply_array(int* arr, int n, int scalar)
+Parâmetros:
+arr: PARAM, ponteiro para o vetor fornecido.
+n: PARAM, tamanho do vetor.
+scalar: PARAM, valor escalar para multiplicação.
+Descrição: Gera uma nova função que multiplica cada elemento de um vetor pelo valor de um escalar fornecido.
+Resultados esperados:
+Antes da multiplicação: o vetor deve permanecer inalterado.
+Após a multiplicação: cada elemento do vetor deve ser multiplicado pelo valor do escalar.
+
+Teste 4 (Cálculo com Parâmetros Mistos)
+
+Função original: int calculate(int* x, int y, int z)
+Parâmetros:
+x: IND, ponteiro indireto para um inteiro.
+y: FIX, valor fixo inteiro.
+z: PARAM, valor fornecido como parâmetro original.
+Descrição: Gera uma nova função que realiza uma operação envolvendo um valor indireto, um valor fixo e um parâmetro fornecido, calculando (*x + y + z).
+Resultados esperados:
+Para x apontando para 2, y fixo como 3, e z fornecido como 5, o resultado deve ser 2 + 3 + 5 = 10.
+
+Teste 5 (Combinação com Parâmetros Originais)
+
+Função original: int combine(int x, int y, int z)
+Parâmetros:
+x: PARAM, valor fornecido como parâmetro original.
+y: PARAM, valor fornecido como parâmetro original.
+z: PARAM, valor fornecido como parâmetro original.
+Descrição: Gera uma nova função que combina três valores fornecidos como parâmetros originais, calculando a expressão x * y + z.
+Resultados esperados:
+Para x = 2, y = 3, e z = 4, o resultado deve ser 2 * 3 + 4 = 10.
+
+Teste 6 (Comparação de Strings com Prefixo)
+
+Função original: int strncmp(const char* s1, const char* s2, size_t n)
+Parâmetros:
+s1: PTR_PAR, valor fixo representando a string "prefixo importante".
+s2: PTR_PAR, parâmetro recebido da nova função.
+n: INT_PAR, número de caracteres a comparar, recebido da nova função.
+Descrição: Gera uma nova função que verifica se uma string fornecida é um prefixo de outra string fixa ("prefixo importante"), utilizando os primeiros n caracteres.
+Resultados esperados:
+Para a string "prefixo" e n = 7, o resultado deve indicar que a string tem o mesmo prefixo (SIM).
+Para a string "não prefixo" e n = 7, o resultado deve indicar que a string não tem o mesmo prefixo (NÃO).
