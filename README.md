@@ -25,12 +25,12 @@ Um buffer para armazenar o código gerado (codigo[])
 
 Prólogo da função (push %rbp; mov %rsp, %rbp)
 Carregamento do endereço da função original em %rax
-### Preparação dos parâmetros conforme especificação:
-
+Preparação dos parâmetros conforme especificação:
+////////////////////////////////////////////////
 FIX: Insere valores constantes nos registradores
 PARAM: Repassa parâmetros recebidos
 IND: Acessa valores através de ponteiros indiretos
-
+////////////////////////////////////////////////
 Chamada à função original (call *%rax)
 Epílogo (leave; ret)
 
